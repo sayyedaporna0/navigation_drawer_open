@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.porna.navigationdrawer.app-mergeDebugResources-36:/layout/fragment_simple.xml",
+        "source": "com.porna.navigationdrawer.app-main-39:/layout/fragment_simple.xml"
+    },
+    {
+        "merged": "com.porna.navigationdrawer.app-mergeDebugResources-36:/layout/nav_header.xml",
+        "source": "com.porna.navigationdrawer.app-main-39:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.porna.navigationdrawer.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "com.porna.navigationdrawer.app-main-39:/layout/activity_main.xml"
+    }
+]

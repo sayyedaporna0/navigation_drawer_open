@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.porna.navigationdrawer.app-debug-37:/drawable_app_logo.xml.flat",
+        "source": "com.porna.navigationdrawer.app-main-39:/drawable/app_logo.xml"
+    },
+    {
+        "merged": "com.porna.navigationdrawer.app-debug-37:/drawable_drawer_background.xml.flat",
+        "source": "com.porna.navigationdrawer.app-main-39:/drawable/drawer_background.xml"
+    },
+    {
+        "merged": "com.porna.navigationdrawer.app-debug-37:/drawable_ic_home.xml.flat",
+        "source": "com.porna.navigationdrawer.app-main-39:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.porna.navigationdrawer.app-debug-37:/layout_fragment_simple.xml.flat",
+        "source": "com.porna.navigationdrawer.app-main-39:/layout/fragment_simple.xml"
+    },
+    {
+        "merged": "com.porna.navigationdrawer.app-debug-37:/layout_activity_main.xml.flat",
+        "source": "com.porna.navigationdrawer.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.porna.navigationdrawer.app-debug-37:/menu_drawer_menu.xml.flat",
+        "source": "com.porna.navigationdrawer.app-main-39:/menu/drawer_menu.xml"
+    },
+    {
+        "merged": "com.porna.navigationdrawer.app-debug-37:/drawable_ic_favorite.xml.flat",
+        "source": "com.porna.navigationdrawer.app-main-39:/drawable/ic_favorite.xml"
+    },
+    {
+        "merged": "com.porna.navigationdrawer.app-debug-37:/color_nav_item_color.xml.flat",
+        "source": "com.porna.navigationdrawer.app-main-39:/color/nav_item_color.xml"
+    },
+    {
+        "merged": "com.porna.navigationdrawer.app-debug-37:/drawable_ic_cart.xml.flat",
+        "source": "com.porna.navigationdrawer.app-main-39:/drawable/ic_cart.xml"
+    },
+    {
+        "merged": "com.porna.navigationdrawer.app-debug-37:/layout_nav_header.xml.flat",
+        "source": "com.porna.navigationdrawer.app-main-39:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.porna.navigationdrawer.app-debug-37:/drawable_ic_delete.xml.flat",
+        "source": "com.porna.navigationdrawer.app-main-39:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.porna.navigationdrawer.app-debug-37:/drawable_ic_calendar.xml.flat",
+        "source": "com.porna.navigationdrawer.app-main-39:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.porna.navigationdrawer.app-debug-37:/drawable_nav_item_background.xml.flat",
+        "source": "com.porna.navigationdrawer.app-main-39:/drawable/nav_item_background.xml"
+    },
+    {
+        "merged": "com.porna.navigationdrawer.app-debug-37:/drawable_header_circle.xml.flat",
+        "source": "com.porna.navigationdrawer.app-main-39:/drawable/header_circle.xml"
+    }
+]
